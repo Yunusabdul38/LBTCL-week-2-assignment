@@ -1,0 +1,17 @@
+{
+  "txid": "1fc82d2363ea830dfaa4e816402ddad233d33cad887a135b0acf7e64c4dc1fa4",
+  "input": [
+    {
+      "txid": "bdecfe38cee7ed47c9be1939033f8453bddf40bf8c1b2477afb9e24869e76d0a",
+      "vout": 1
+    }
+  ],
+  "output": [
+    {
+      "scriptpubkey": "00142a369551489a92f645cdb9ff15503a4c9867d762",
+      "amount": 29.99998000
+    }
+  ],
+  "fee": 0.00001000,
+  "weight": 437
+}

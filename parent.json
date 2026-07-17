@@ -1,0 +1,25 @@
+{
+  "txid": "bdecfe38cee7ed47c9be1939033f8453bddf40bf8c1b2477afb9e24869e76d0a",
+  "input": [
+    {
+      "txid": "e65fce21b67194c45d4165921b54be45d86b93c7335baa854cc4f6be46c12862",
+      "vout": 0
+    },
+    {
+      "txid": "1290b7cbb8f67efaea587695501655ae7ea925fabf59967732aca7a70369d0be",
+      "vout": 0
+    }
+  ],
+  "output": [
+    {
+      "scriptpubkey": "0014746292e1573ee24496a9bbf1a6509decd4abec58",
+      "amount": 70.00000000
+    },
+    {
+      "scriptpubkey": "0014dad0c2f0cb65d6664a44730a8b24b32a212003d3",
+      "amount": 29.99999000
+    }
+  ],
+  "fee": 0.00001000,
+  "weight": 832
+}
